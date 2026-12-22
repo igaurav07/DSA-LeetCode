@@ -1,26 +1,19 @@
 
 class Solution {
 public:
-    vector<int> nums;
+    unordered_map<int, vector<int>> mp;
 
     Solution(vector<int>& nums) {
-        this->nums = nums;
+        for (int i = 0; i < nums.size(); i++) {
+            mp[nums[i]].push_back(i);
+        }
     }
 
     int pick(int target) {
-        int count = 0;
-        int ans = -1;
+        vector<int>& indices = mp[target];
 
-        for (int i = 0; i < nums.size(); i++) {
-            if (nums[i] == target) {
-                count++;
+        int randomIndex = rand() % indices.size();
 
-                if (rand() % count == 0) {
-                    ans = i;
-                }
-            }
-        }
-
-        return ans;
+        return indices[randomIndex];
     }
 };
