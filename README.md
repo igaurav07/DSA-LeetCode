@@ -205,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/igaurav07/DSA-LeetCode/tree/master/1791-find-center-of-star-graph) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/igaurav07/DSA-LeetCode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/igaurav07/DSA-LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/igaurav07/DSA-LeetCode/tree/master/3532-path-existence-queries-in-a-graph-i) |
