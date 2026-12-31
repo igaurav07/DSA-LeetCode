@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/igaurav07/DSA-LeetCode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/igaurav07/DSA-LeetCode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/igaurav07/DSA-LeetCode/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/igaurav07/DSA-LeetCode/tree/master/0319-bulb-switcher) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/igaurav07/DSA-LeetCode/tree/master/0013-roman-to-integer) |
 | [0398-random-pick-index](https://github.com/igaurav07/DSA-LeetCode/tree/master/0398-random-pick-index) |
 | [1386-cinema-seat-allocation](https://github.com/igaurav07/DSA-LeetCode/tree/master/1386-cinema-seat-allocation) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/igaurav07/DSA-LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -160,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/igaurav07/DSA-LeetCode/tree/master/0013-roman-to-integer) |
 | [0115-distinct-subsequences](https://github.com/igaurav07/DSA-LeetCode/tree/master/0115-distinct-subsequences) |
 | [0344-reverse-string](https://github.com/igaurav07/DSA-LeetCode/tree/master/0344-reverse-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/igaurav07/DSA-LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
